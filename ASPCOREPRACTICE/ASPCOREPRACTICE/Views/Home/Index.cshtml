@@ -1,0 +1,22 @@
+﻿@using ASPCOREPRACTICE.Models
+
+@{
+	var students = ViewData["MyStudent"] as List<StudentModel>;
+}
+@* <table>
+	<tr>
+		<th>Student id</th>
+		<th>Name</th>
+		<th>Gender</th>
+		<th>Age(years)</th>
+	</tr>
+	@foreach(var std in students){
+	<tr>
+			<td>@std.Sid</td>
+		<td>@std.Name</td>
+		<td>@std.Gender</td>
+		<td>@std.Age</td>
+	</tr>
+
+	}
+</table> *@
